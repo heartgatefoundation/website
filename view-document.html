@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Document Viewer - Heart Gate Foundation</title>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{--garnet:#7B2D3B;--garnet-dark:#5C2230;--bg:#FAF9F7;--white:#FFFFFF;--text:#1C1917;--text-secondary:#57534E;--border:#E7E5E4;--font:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen,Ubuntu,Cantarell,'Helvetica Neue',sans-serif}
+body{font-family:var(--font);background:var(--bg);color:var(--text)}
+.viewer-header{background:var(--white);border-bottom:1px solid var(--border);padding:0.75rem 1rem;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem}
+.viewer-header a{color:var(--garnet);text-decoration:none;font-size:0.9rem;font-weight:600}
+.viewer-header a:hover{color:var(--garnet-dark)}
+.viewer-title{font-size:0.95rem;color:var(--text-secondary)}
+.viewer-frame{width:100%;height:calc(100vh - 52px);border:none;display:block}
+.viewer-fallback{padding:2rem;text-align:center;color:var(--text-secondary)}
+.viewer-fallback a{color:var(--garnet)}
+</style>
+</head>
+<body>
+<div class="viewer-header">
+  <a href="about.html#transparency">&larr; Back to transparency</a>
+  <span class="viewer-title" id="doc-title">Document</span>
+</div>
+<iframe class="viewer-frame" id="pdf-frame" sandbox="allow-same-origin" title="Document viewer"></iframe>
+<div class="viewer-fallback" id="fallback" style="display:none;">
+  <p>Your browser cannot display this document inline.</p>
+  <p>Please go <a href="about.html#transparency">back to the transparency page</a> to find the document.</p>
+</div>
+<script>
+(function(){
+  var docs={
+    'cac-certificate':{file:'documents/CERTIFICATE - THE HEART GATE EMPOWERMENT FOUNDATION.pdf',title:'CAC Certificate of Incorporation'},
+    'constitution':{file:'documents/Constitution - THE HEART GATE EMPOWERMENT FOUNDATION.pdf',title:'Constitution'},
+    'logo':{file:'documents/HEARTGATE FOUNDATION LOGO PROPOSAL_050957.pdf',title:'Logo Proposal'}
+  };
+  var params=new URLSearchParams(window.location.search);
+  var docId=params.get('doc');
+  if(!docId||!docs[docId]){
+    document.getElementById('fallback').style.display='block';
+    document.getElementById('pdf-frame').style.display='none';
+    return;
+  }
+  var doc=docs[docId];
+  document.getElementById('doc-title').textContent=doc.title;
+  document.title=doc.title+' - Heart Gate Foundation';
+  var frame=document.getElementById('pdf-frame');
+  frame.src=doc.file+'#toolbar=0&navpanes=0&scrollbar=1';
+})();
+</script>
+<noscript>
+<div class="viewer-fallback">
+  <p>JavaScript is required to view documents. Please go <a href="about.html#transparency">back to the transparency page</a>.</p>
+</div>
+</noscript>
+</body>
+</html>
