@@ -1,0 +1,46 @@
+{
+  "SITE_NAME": "The Heart Gate Empowerment Foundation",
+  "SHORT_NAME": "Heart Gate Foundation",
+  "TAGLINE": "Opening paths to health, education and opportunity in Nigeria",
+  "RC_NUMBER": "RC 9772451",
+  "INCORPORATION_DATE": "13 August 2026",
+  "INCORPORATION_PLACE": "Abuja",
+  "REGISTERED_OFFICE": "26, Akintunde Street, Mafoluku, Oshodi-Isolo, Lagos State, Nigeria",
+  "PHONE_1": "+234 810 858 6473",
+  "PHONE_2": "+234 806 448 8078",
+  "EMAIL": "sobolarinwa@gmail.com",
+  "DONATE_ENABLED": false,
+  "PAYMENT_LINK": "",
+  "TRUSTEES": [
+    { "name": "Sulaiman Idowu Nuhu", "role": "Chairman" },
+    { "name": "Ogun Jamiu Adewale", "role": "Secretary" },
+    { "name": "Bolarinwa Sherifdeen Oluwaseyi", "role": "Trustee" },
+    { "name": "Kazeem Khayrundeen Aremu", "role": "Trustee" }
+  ],
+  "PROGRAMMES": [
+    {
+      "id": "health-access",
+      "name": "Health Access",
+      "object": "To facilitate access to free and quality health insurance schemes for vulnerable individuals and low-income households.",
+      "summary": "We help vulnerable individuals and low-income households gain access to health insurance schemes they could not otherwise afford."
+    },
+    {
+      "id": "livelihood-support",
+      "name": "Livelihood Support",
+      "object": "To provide business support to distressed individuals seeking to rebuild sustainable livelihoods.",
+      "summary": "We provide business support to people in difficult circumstances who are working to rebuild sustainable livelihoods."
+    },
+    {
+      "id": "food-relief",
+      "name": "Food Relief",
+      "object": "To distribute food assistance and relief materials to underprivileged persons.",
+      "summary": "We distribute food and relief materials to people who do not have enough to meet their basic needs."
+    },
+    {
+      "id": "education-grants",
+      "name": "Education Grants",
+      "object": "To promote access to quality education by facilitating scholarships, bursaries, and educational grants for financially disadvantaged students.",
+      "summary": "We facilitate scholarships, bursaries and educational grants for students who cannot afford the cost of their education."
+    }
+  ]
+}
