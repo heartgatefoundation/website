@@ -3,32 +3,114 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>The Heart Gate Empowerment Foundation - Health, education and opportunity in Nigeria</title>
-<meta name="description" content="The Heart Gate Empowerment Foundation is a registered Nigerian charity (RC 9772451) working in health, education, poverty alleviation and community development. Based in Lagos, registered nationwide.">
+<title>Heart Gate Foundation | Health, education and opportunities in Nigeria</title>
+<meta name="description" content="The Heart Gate Empowerment Foundation is a registered Nigerian charity (RC 9772451) working in health, education, livelihood support and food relief. Based in Lagos, registered nationwide.">
 <style>
+/* Critical inline CSS: reset, tokens, body, header/nav, hero, buttons */
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-html{-webkit-text-size-adjust:100%}img,svg{display:block;max-width:100%}
-:root{--garnet:#7B2D3B;--garnet-dark:#5C2230;--garnet-light:#F5E6E9;--bg:#FAF9F7;--white:#FFFFFF;--text:#1C1917;--text-secondary:#57534E;--border:#E7E5E4;--radius:4px;--font:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen,Ubuntu,Cantarell,'Helvetica Neue',sans-serif;--font-serif:Georgia,'Times New Roman',Times,serif;--max-w:920px;--space-sm:0.5rem;--space-md:1rem;--space-lg:1.5rem;--space-xl:2.5rem;--space-2xl:4rem}
-body{font-family:var(--font);font-size:1rem;line-height:1.6;color:var(--text);background:var(--bg);-webkit-font-smoothing:antialiased}
-a{color:var(--garnet);text-decoration-thickness:1px;text-underline-offset:2px}a:hover{color:var(--garnet-dark)}
-h1,h2,h3,h4{line-height:1.25;font-weight:700}
-.container{max-width:var(--max-w);margin:0 auto;padding:0 var(--space-md)}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+img,svg{display:block;max-width:100%}ul,ol{list-style:none}button{font:inherit;cursor:pointer}
+:root{--teal:#008476;--teal-dark:#006459;--teal-light:#E6F5F2;--magenta:#BE4A93;--magenta-dark:#9A3B77;--ink:#1A1A2E;--stone:#57534E;--white:#FFFFFF;--border:#E0DDD8;--font-sans:'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Noto Sans',sans-serif;--font-serif:'IBM Plex Serif',Georgia,'Times New Roman',serif;--max-w:920px;--sp-1:0.25rem;--sp-2:0.5rem;--sp-3:0.75rem;--sp-4:1rem;--sp-6:1.5rem;--sp-8:2rem;--sp-12:3rem;--sp-16:4rem}
+body{font-family:var(--font-sans);font-size:1rem;line-height:1.6;color:var(--ink);background:var(--white);-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
+a{color:var(--teal);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:2px;transition:color .15s}a:hover{color:var(--teal-dark)}
+:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+h1,h2,h3,h4,h5,h6{line-height:1.25;font-weight:700;color:var(--ink)}
+h1{font-family:var(--font-serif);font-size:1.75rem}
+h2{font-family:var(--font-serif);font-size:1.35rem;margin-bottom:var(--sp-4)}
+h3{font-family:var(--font-sans);font-size:1.1rem;margin-bottom:var(--sp-2)}
+p+p{margin-top:var(--sp-4)}
+.container{max-width:var(--max-w);margin:0 auto;padding:0 var(--sp-4)}
+/* Header / Nav */
 .site-header{background:var(--white);border-bottom:1px solid var(--border);position:sticky;top:0;z-index:100}
-.nav-wrap{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;padding:var(--space-sm) var(--space-md);max-width:var(--max-w);margin:0 auto}
-.nav-brand{font-weight:700;font-size:1.1rem;color:var(--garnet);text-decoration:none;letter-spacing:-0.01em}.nav-brand:hover{color:var(--garnet-dark)}
-.nav-toggle{display:none}.nav-toggle-label{display:none;cursor:pointer;padding:var(--space-sm);font-size:1.4rem;line-height:1;color:var(--text);user-select:none}
-.nav-links{display:flex;align-items:center;gap:var(--space-md);list-style:none}
-.nav-links a{font-size:0.9rem;color:var(--text-secondary);text-decoration:none;white-space:nowrap}.nav-links a:hover{color:var(--garnet)}.nav-links a[aria-current="page"]{color:var(--garnet);font-weight:600}
-.nav-ctas{display:flex;gap:var(--space-sm);align-items:center}
-.btn{display:inline-block;font-family:var(--font);font-size:0.875rem;font-weight:600;letter-spacing:0.02em;text-transform:uppercase;text-decoration:none;padding:0.6rem 1.25rem;border:2px solid var(--garnet);color:var(--garnet);background:transparent;cursor:pointer;transition:background 0.15s,color 0.15s;line-height:1.2}
-.btn:hover{background:var(--garnet);color:var(--white)}.btn-filled{background:var(--garnet);color:var(--white)}.btn-filled:hover{background:var(--garnet-dark);border-color:var(--garnet-dark);color:var(--white)}
-.btn-sm{font-size:0.8rem;padding:0.45rem 0.9rem}
-.hero{padding:var(--space-2xl) 0;background:var(--white);border-bottom:1px solid var(--border)}
-.hero h1{font-family:var(--font-serif);font-size:2rem;max-width:600px;margin-bottom:var(--space-md)}
-.hero-sub{font-size:1.1rem;color:var(--text-secondary);max-width:560px;margin-bottom:var(--space-xl)}
-.hero-ctas{display:flex;gap:var(--space-md);flex-wrap:wrap}
-@media(max-width:700px){.nav-toggle-label{display:block}.nav-links{flex-basis:100%;flex-direction:column;align-items:flex-start;gap:0.25rem;max-height:0;overflow:hidden;transition:max-height 0.3s ease}.nav-toggle:checked~.nav-links{max-height:300px;padding:var(--space-sm) 0}.nav-ctas{gap:0.25rem}.nav-ctas .btn-sm{font-size:0.7rem;padding:0.35rem 0.6rem}.hero h1{font-size:1.6rem}}
-@media(min-width:700px){.hero h1{font-size:2.5rem}}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;padding:var(--sp-3) var(--sp-4);max-width:var(--max-w);margin:0 auto}
+.nav-brand{display:flex;align-items:center;gap:var(--sp-2);font-family:var(--font-serif);font-weight:700;font-size:1.1rem;color:var(--teal);text-decoration:none;letter-spacing:-0.01em;white-space:nowrap}
+.nav-brand:hover{color:var(--teal-dark)}
+.nav-brand img{height:40px;width:auto}
+.nav-toggle{display:none;background:none;border:none;padding:var(--sp-2);color:var(--ink);line-height:1;min-width:44px;min-height:44px;align-items:center;justify-content:center}
+.nav-toggle svg{pointer-events:none}
+.nav-links{display:flex;align-items:center;gap:var(--sp-4)}
+.nav-links a{font-size:.875rem;font-weight:400;color:var(--stone);text-decoration:none;white-space:nowrap;padding:var(--sp-1) 0;transition:color .15s}
+.nav-links a:hover{color:var(--teal)}
+.nav-links a[aria-current="page"]{color:var(--teal);font-weight:600}
+.nav-ctas{display:flex;gap:var(--sp-2);align-items:center}
+/* Buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;font-family:var(--font-sans);font-size:.875rem;font-weight:600;text-decoration:none;padding:.625rem 1.25rem;min-height:44px;border:2px solid var(--teal);color:var(--teal);background:transparent;cursor:pointer;transition:background .15s,color .15s,border-color .15s;line-height:1.2}
+.btn:hover{background:var(--teal);color:var(--white)}
+.btn-primary{background:var(--teal);color:var(--white)}
+.btn-primary:hover{background:var(--teal-dark);border-color:var(--teal-dark);color:var(--white)}
+.btn-filled{background:var(--teal);color:var(--white)}
+.btn-filled:hover{background:var(--teal-dark);border-color:var(--teal-dark);color:var(--white)}
+.btn-accent{border-color:var(--magenta);color:var(--magenta);background:transparent}
+.btn-accent:hover{background:var(--magenta);border-color:var(--magenta);color:var(--white)}
+.btn-sm{font-size:.8rem;padding:.4rem .9rem;min-height:36px}
+/* Hero */
+.hero{padding:var(--sp-16) 0;background:var(--white);border-bottom:1px solid var(--border)}
+.hero h1{font-family:var(--font-serif);font-size:1.75rem;max-width:600px;margin-bottom:var(--sp-4)}
+.hero-sub{font-size:1.1rem;color:var(--stone);max-width:560px;margin-bottom:var(--sp-4);line-height:1.6}
+.hero-context{font-size:.95rem;color:var(--stone);max-width:560px;margin-bottom:var(--sp-8)}
+.hero-ctas{display:flex;gap:var(--sp-4);flex-wrap:wrap}
+/* Trust bar */
+.trust-bar{background:var(--teal-light);padding:var(--sp-3) 0;font-size:.875rem;color:var(--teal-dark);text-align:center}
+.trust-bar strong{font-weight:600}
+/* Section */
+.section{padding:var(--sp-16) 0}
+.section+.section{padding-top:0}
+.section-title{font-family:var(--font-serif);font-size:1.35rem;margin-bottom:var(--sp-6)}
+.section-intro{max-width:640px;color:var(--stone);margin-bottom:var(--sp-8)}
+/* Card grid */
+.card-grid{display:grid;grid-template-columns:1fr;gap:var(--sp-6)}
+/* Programme card with teal left border */
+.card.programme-card{background:var(--white);border:1px solid var(--border);border-left:4px solid var(--teal);padding:var(--sp-6)}
+.card.programme-card h3{color:var(--teal);margin-bottom:var(--sp-2)}
+.card.programme-card p{color:var(--stone);font-size:.95rem}
+.card.programme-card .learn-more{display:inline-block;margin-top:var(--sp-4);font-size:.875rem;font-weight:600}
+/* Ledger empty */
+.ledger-empty{text-align:center;padding:var(--sp-16) var(--sp-6);background:var(--white);border:1px solid var(--border)}
+.ledger-empty h3{font-family:var(--font-serif);margin-bottom:var(--sp-4);color:var(--teal)}
+.ledger-empty p{color:var(--stone);max-width:520px;margin:0 auto var(--sp-2)}
+/* Map section */
+.map-section{background:var(--white);border:1px solid var(--border);padding:var(--sp-6);display:flex;gap:var(--sp-6);align-items:center;flex-wrap:wrap}
+.map-section svg{flex:0 0 200px;max-width:200px}
+.map-caption{flex:1;min-width:200px}
+.map-caption p{color:var(--stone);font-size:.95rem}
+/* CTA section */
+.cta-section{background:var(--teal-light);padding:var(--sp-16) 0;text-align:center}
+.cta-section p{color:var(--stone);max-width:480px;margin:0 auto var(--sp-6)}
+.cta-section .cta-buttons{display:flex;gap:var(--sp-4);justify-content:center;flex-wrap:wrap}
+/* Footer */
+.site-footer{background:var(--teal-dark);color:rgba(255,255,255,.7);padding:var(--sp-16) 0;margin-top:var(--sp-16);font-size:.9rem}
+.site-footer a{color:rgba(255,255,255,.85);text-decoration-color:rgba(255,255,255,.3)}
+.site-footer a:hover{color:var(--white)}
+.footer-grid{display:grid;grid-template-columns:1fr;gap:var(--sp-6)}
+.footer-col h4{color:var(--white);font-size:.85rem;font-weight:600;letter-spacing:.02em;margin-bottom:var(--sp-2)}
+.footer-col li{margin-bottom:var(--sp-1)}
+.footer-col p{margin-bottom:var(--sp-2)}
+.footer-bottom{margin-top:var(--sp-6);padding-top:var(--sp-6);border-top:1px solid rgba(255,255,255,.15);font-size:.8rem}
+.footer-accountability{font-size:.85rem;font-style:italic;color:rgba(255,255,255,.6);margin-top:var(--sp-4)}
+/* Responsive */
+@media(max-width:699px){
+  .nav-toggle{display:flex}
+  .nav-links{position:absolute;top:100%;left:0;right:0;background:var(--white);border-bottom:1px solid var(--border);flex-direction:column;align-items:stretch;padding:0 var(--sp-4);max-height:0;overflow:hidden;transition:max-height .3s ease,padding .3s ease}
+  .nav-toggle[aria-expanded="true"]~.nav-links{max-height:400px;padding:var(--sp-2) var(--sp-4) var(--sp-4)}
+  .nav-links a{padding:var(--sp-2) 0;min-height:44px;display:flex;align-items:center}
+  .nav-ctas{gap:var(--sp-1)}
+  .nav-ctas .btn{font-size:.8rem;padding:.4rem .75rem;min-height:44px}
+  .hero h1{font-size:1.75rem}
+  .card-grid{gap:var(--sp-4)}
+  .map-section{flex-direction:column}
+  .map-section svg{flex:none;max-width:160px}
+  .footer-grid{gap:var(--sp-8)}
+}
+@media(min-width:700px){
+  h1{font-size:2.25rem}
+  h2{font-size:1.5rem}
+  .section-title{font-size:1.5rem}
+  .hero h1{font-size:2.25rem}
+  .card-grid{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:repeat(3,1fr)}
+  .nav-wrap{gap:var(--sp-4)}
+}
 </style>
 <link rel="stylesheet" href="css/style.css" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="css/style.css"></noscript>
@@ -37,405 +119,178 @@ h1,h2,h3,h4{line-height:1.25;font-weight:700}
 
 <header class="site-header">
   <nav class="nav-wrap" aria-label="Main navigation">
-    <a href="index.html" class="nav-brand">Heart Gate Foundation</a>
-    <label for="nav-toggle" class="nav-toggle-label" aria-label="Open menu">&#9776;</label>
-    <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-hidden="true">
-    <ul class="nav-links">
+    <a href="index.html" class="nav-brand">
+      <img src="documents/tentative_logo.png" alt="Heart Gate Foundation" height="40">
+      <span>Heart Gate Foundation</span>
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="main-nav-links" aria-label="Open menu">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+    </button>
+    <ul class="nav-links" id="main-nav-links">
+      <li><a href="apply.html">Apply for Support</a></li>
+      <li><a href="volunteer.html">Get involved</a></li>
       <li><a href="about.html">About</a></li>
-      <li><a href="programmes.html">Programmes</a></li>
-      <li><a href="impact.html">Our Work</a></li>
-      <li><a href="news.html">News</a></li>
+      <li><a href="our-work.html">Our work</a></li>
+      <li><a href="#contact">Contact</a></li>
     </ul>
     <div class="nav-ctas">
-      <a href="get-involved.html" class="btn btn-sm btn-filled">Apply for support</a>
-      <a href="get-involved.html#volunteer" class="btn btn-sm">Volunteer</a>
+      <a href="apply.html" class="btn btn-primary btn-sm">Apply for Support</a>
     </div>
   </nav>
 </header>
 
 <main>
-  <!-- Welcome bar -->
-  <div class="welcome-bar">
+
+  <!-- 1. HERO -->
+  <section class="hero">
     <div class="container">
-      Welcome to the Heart Gate Empowerment Foundation. We are here to help. <a href="get-involved.html">Find out if we can support you.</a>
+      <h1>Opening paths to health, education and opportunities in Nigeria</h1>
+      <p class="hero-sub">If you need health insurance, help starting a business, food support or help with school fees, we may be able to help.</p>
+      <p class="hero-context">Heart Gate Foundation is a registered charity in Lagos, setting up programmes in four areas.</p>
+      <div class="hero-ctas">
+        <a href="apply.html" class="btn btn-primary">Apply for Support</a>
+        <a href="volunteer.html" class="btn">I want to volunteer</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. TRUST BAR -->
+  <div class="trust-bar">
+    <div class="container">
+      <strong>Registered charity: RC 9772451</strong>
     </div>
   </div>
 
-  <section class="hero">
-    <div class="container">
-      <h1>Opening paths to health, education and opportunity in Nigeria</h1>
-      <p class="hero-sub">The Heart Gate Empowerment Foundation is a registered charity based in Lagos, working to connect people with the resources they need. We focus on four areas: health insurance access, livelihood support, food relief and education grants.</p>
-      <div class="hero-ctas">
-        <a href="get-involved.html" class="btn btn-filled">Apply for support</a>
-        <a href="get-involved.html#volunteer" class="btn">Volunteer with us</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- Inspirational quote -->
-  <section class="quote-section">
-    <div class="container">
-      <p class="quote-text" id="quote-text">"If you want to go fast, go alone. If you want to go far, go together."</p>
-      <p class="quote-attr" id="quote-attr">African proverb</p>
-    </div>
-  </section>
-
-  <!-- Programmes overview -->
+  <!-- 3. FOUR PROGRAMME CARDS -->
   <section class="section">
     <div class="container">
-      <h2 class="section-title">What we do</h2>
-      <p class="section-intro">We are setting up programmes under four charitable objects registered with the Corporate Affairs Commission. Each programme page explains who it is for, what support is available, and how to apply.</p>
-      <div class="card-grid" id="programmes-grid">
-        <noscript>
-          <div class="noscript-msg">
-            <p>Programme details load from our data files. <a href="programmes.html">View all programmes</a> or <a href="content/config.json">view the data directly</a>.</p>
-          </div>
-        </noscript>
-        <!-- JS populates from config.json; static fallback cards below shown if JS fails -->
-        <div class="card">
-          <h3><a href="programmes.html">View our programmes</a></h3>
-          <p>We work across health, education, poverty alleviation and community development. Visit the programmes page to learn what each one covers and who can apply.</p>
+      <h2 class="section-title">Our programmes</h2>
+      <div class="card-grid">
+
+        <div class="card programme-card">
+          <h3>Health Access</h3>
+          <p>We help vulnerable individuals and low-income households gain access to health insurance they could not otherwise afford.</p>
+          <a href="health-access.html" class="learn-more">Learn more</a>
         </div>
+
+        <div class="card programme-card">
+          <h3>Livelihood Support</h3>
+          <p>We provide business support to people in difficult circumstances who are working to rebuild sustainable livelihoods.</p>
+          <a href="livelihood-support.html" class="learn-more">Learn more</a>
+        </div>
+
+        <div class="card programme-card">
+          <h3>Food Relief</h3>
+          <p>We distribute food and relief materials to people who do not have enough to meet their basic needs.</p>
+          <a href="food-relief.html" class="learn-more">Learn more</a>
+        </div>
+
+        <div class="card programme-card">
+          <h3>Education Grants</h3>
+          <p>We facilitate scholarships, bursaries and educational grants for students who cannot afford the cost of their education.</p>
+          <a href="education-grants.html" class="learn-more">Learn more</a>
+        </div>
+
       </div>
     </div>
   </section>
 
-  <!-- Our work so far -->
+  <!-- 4. OUR WORK SO FAR -->
   <section class="section">
     <div class="container">
       <h2 class="section-title">Our work so far</h2>
-      <div id="impact-summary">
-        <div class="ledger-empty">
-          <h3>We are just getting started</h3>
-          <p>Heart Gate Foundation was incorporated on 13 August 2026. Our first programmes are being set up now.</p>
-          <p>Every completed activity will be published here with its date, location and cost. No exceptions.</p>
-          <a href="impact.html" class="btn btn-sm mt-lg">View the full ledger</a>
-        </div>
+      <div class="ledger-empty">
+        <h3>We are just getting started</h3>
+        <p>The Heart Gate Empowerment Foundation was incorporated on 13 August 2026. Our first programmes are being set up.</p>
+        <p>Every completed activity will be published here with its date, location and cost.</p>
+        <a href="our-work.html" class="btn btn-sm mt-6">View the full record</a>
       </div>
     </div>
   </section>
 
-  <!-- Where we operate - Interactive map -->
+  <!-- 5. WHERE WE OPERATE -->
   <section class="section">
     <div class="container">
       <h2 class="section-title">Where we operate</h2>
-      <div class="nigeria-map-wrap" id="nigeria-map-wrap">
-        <div class="nigeria-map-header">
-          <h3>Registered nationwide, operating from Lagos</h3>
-          <div class="nigeria-map-legend">
-            <span><i class="legend-dot dot-current"></i> Current base</span>
-            <span><i class="legend-dot dot-active"></i> Active</span>
-            <span><i class="legend-dot dot-default"></i> Coming soon</span>
-          </div>
-        </div>
-        <p style="color:var(--text-secondary);font-size:0.9rem;margin-bottom:var(--space-md);">Click or tap any state to see our work there. States where we have completed activities are highlighted.</p>
-        <svg class="nigeria-map-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 900" role="img" aria-label="Interactive map of Nigeria showing all 36 states and FCT">
-          <title>Map of Nigeria - 36 states and FCT</title>
-          <defs>
-            <style>
-              .state-path{fill:#E7E5E4;stroke:#FFFFFF;stroke-width:1.5;cursor:pointer;transition:fill 0.15s}
-              .state-path:hover{fill:#C9A0A8}
-              .state-path.active{fill:#F5E6E9;stroke:#7B2D3B;stroke-width:2}
-              .state-path.active:hover{fill:#DBBDC3}
-              .state-path.current{fill:#7B2D3B;stroke:#5C2230;stroke-width:2}
-              .state-path.current:hover{fill:#9E4A5A}
-              .state-label{font-family:-apple-system,sans-serif;font-size:9px;fill:#57534E;pointer-events:none;text-anchor:middle}
-              .state-label.current{fill:#FFFFFF;font-weight:600}
-            </style>
-          </defs>
-          <!-- South West -->
-          <path id="lagos" class="state-path current" d="M17,648 L46,662 L75,680 L100,680 L108,666 L87,652 L58,663 L21,639Z" data-state="Lagos" data-zone="SW"/>
-          <path id="ogun" class="state-path" d="M17,648 L21,639 L58,663 L87,652 L108,666 L108,630 L92,608 L67,594 L42,598 L17,616Z" data-state="Ogun" data-zone="SW"/>
-          <path id="oyo" class="state-path" d="M17,616 L42,598 L67,594 L92,608 L108,630 L129,608 L154,585 L175,562 L175,535 L171,495 L133,468 L83,459 L42,486 L17,526Z" data-state="Oyo" data-zone="SW"/>
-          <path id="osun" class="state-path" d="M154,585 L175,562 L200,572 L221,558 L212,531 L175,535Z" data-state="Osun" data-zone="SW"/>
-          <path id="ekiti" class="state-path" d="M200,572 L221,558 L242,549 L267,562 L275,540 L242,526 L212,531Z" data-state="Ekiti" data-zone="SW"/>
-          <path id="ondo" class="state-path" d="M108,666 L100,680 L142,734 L187,742 L217,720 L242,680 L267,644 L267,621 L267,562 L242,549 L221,558 L200,572 L175,562 L154,585 L129,608 L108,630Z" data-state="Ondo" data-zone="SW"/>
-          <!-- South South -->
-          <path id="edo" class="state-path" d="M267,562 L267,621 L267,644 L283,662 L304,693 L333,698 L350,675 L350,639 L342,603 L317,585 L292,580 L275,540Z" data-state="Edo" data-zone="SS"/>
-          <path id="delta" class="state-path" d="M242,680 L217,720 L217,747 L233,778 L271,792 L304,783 L329,760 L333,725 L333,698 L304,693 L283,662 L267,644Z" data-state="Delta" data-zone="SS"/>
-          <path id="bayelsa" class="state-path" d="M271,792 L304,783 L329,805 L337,837 L321,860 L283,864 L258,842 L254,810Z" data-state="Bayelsa" data-zone="SS"/>
-          <path id="rivers" class="state-path" d="M329,760 L329,805 L337,837 L362,850 L392,846 L408,819 L400,778 L387,747 L362,734 L333,725Z" data-state="Rivers" data-zone="SS"/>
-          <path id="akwa-ibom" class="state-path" d="M408,819 L429,842 L454,846 L479,832 L483,796 L471,765 L441,756 L421,774 L400,778Z" data-state="Akwa Ibom" data-zone="SS"/>
-          <path id="cross-river" class="state-path" d="M441,756 L471,765 L483,796 L487,756 L504,720 L525,684 L546,657 L533,634 L508,626 L487,648 L462,670 L446,706Z" data-state="Cross River" data-zone="SS"/>
-          <!-- South East -->
-          <path id="anambra" class="state-path" d="M350,675 L350,639 L371,639 L392,648 L387,684 L367,702 L350,698Z" data-state="Anambra" data-zone="SE"/>
-          <path id="enugu" class="state-path" d="M392,648 L387,684 L396,706 L421,702 L446,688 L446,662 L425,639 L404,639Z" data-state="Enugu" data-zone="SE"/>
-          <path id="ebonyi" class="state-path" d="M446,688 L446,706 L462,720 L487,716 L508,698 L508,666 L487,648 L462,670 L446,662Z" data-state="Ebonyi" data-zone="SE"/>
-          <path id="imo" class="state-path" d="M350,698 L367,702 L387,684 L396,706 L387,747 L362,734 L333,725 L333,698Z" data-state="Imo" data-zone="SE"/>
-          <path id="abia" class="state-path" d="M396,706 L421,702 L446,706 L462,720 L446,752 L421,774 L400,778 L387,747Z" data-state="Abia" data-zone="SE"/>
-          <!-- North Central -->
-          <path id="kwara" class="state-path" d="M17,526 L42,486 L83,459 L133,468 L171,495 L187,477 L212,459 L267,450 L312,481 L287,477 L275,540 L242,526 L212,531 L175,535 L171,495Z" data-state="Kwara" data-zone="NC"/>
-          <path id="niger" class="state-path" d="M83,459 L42,486 L17,526 L17,468 L58,405 L108,351 L158,315 L208,297 L242,288 L254,324 L283,360 L312,391 L346,405 L379,391 L379,436 L379,477 L337,477 L312,481 L267,450 L212,459 L187,477 L171,495 L133,468Z" data-state="Niger" data-zone="NC"/>
-          <path id="fct" class="state-path" d="M379,477 L379,436 L404,428 L412,428 L421,445 L416,468 L404,477Z" data-state="FCT" data-zone="NC"/>
-          <path id="kogi" class="state-path" d="M275,540 L287,477 L312,481 L337,477 L379,477 L404,477 L416,468 L421,500 L416,531 L404,558 L383,580 L350,585 L317,585 L292,580Z" data-state="Kogi" data-zone="NC"/>
-          <path id="benue" class="state-path" d="M416,468 L421,445 L437,464 L466,481 L500,500 L529,526 L550,554 L566,580 L554,608 L533,634 L508,626 L446,662 L425,639 L404,639 L392,648 L383,580 L404,558 L416,531 L421,500Z" data-state="Benue" data-zone="NC"/>
-          <path id="plateau" class="state-path" d="M500,500 L529,486 L554,459 L583,428 L608,400 L621,423 L625,450 L608,481 L587,509 L566,531 L550,554 L529,526Z" data-state="Plateau" data-zone="NC"/>
-          <path id="nassarawa" class="state-path" d="M421,445 L437,464 L466,481 L500,500 L529,486 L554,459 L554,423 L525,405 L491,414 L458,423 L429,436 L421,445Z" data-state="Nassarawa" data-zone="NC"/>
-          <!-- North West -->
-          <path id="sokoto" class="state-path" d="M133,27 L196,14 L254,45 L283,59 L283,99 L258,126 L229,135 L187,117 L150,99 L121,72Z" data-state="Sokoto" data-zone="NW"/>
-          <path id="zamfara" class="state-path" d="M258,126 L283,99 L283,59 L317,76 L358,99 L375,121 L375,162 L350,189 L317,194 L283,171 L258,153Z" data-state="Zamfara" data-zone="NW"/>
-          <path id="kebbi" class="state-path" d="M121,72 L150,99 L187,117 L229,135 L258,126 L258,153 L242,198 L217,234 L179,261 L146,270 L104,252 L75,211 L58,171 L67,126 L96,90Z" data-state="Kebbi" data-zone="NW"/>
-          <path id="katsina" class="state-path" d="M358,99 L375,81 L408,54 L441,45 L462,63 L466,99 L458,135 L433,166 L408,185 L383,189 L375,162 L375,121Z" data-state="Katsina" data-zone="NW"/>
-          <path id="kano" class="state-path" d="M433,166 L458,135 L466,99 L496,99 L525,117 L546,144 L554,175 L546,207 L516,230 L487,243 L458,239 L433,216Z" data-state="Kano" data-zone="NW"/>
-          <path id="jigawa" class="state-path" d="M525,117 L546,99 L575,81 L608,72 L641,76 L671,95 L691,121 L679,162 L650,189 L625,207 L591,216 L562,220 L546,207 L546,175 L554,144Z" data-state="Jigawa" data-zone="NW"/>
-          <path id="kaduna" class="state-path" d="M283,171 L317,194 L350,189 L375,162 L383,189 L408,185 L433,216 L458,239 L487,243 L504,270 L508,306 L500,342 L483,374 L458,396 L429,414 L404,400 L379,391 L346,405 L312,391 L283,360 L254,324 L242,288 L242,252 L250,216Z" data-state="Kaduna" data-zone="NW"/>
-          <!-- North East -->
-          <path id="bauchi" class="state-path" d="M504,270 L516,230 L546,207 L562,220 L591,216 L625,207 L650,225 L666,256 L675,292 L666,329 L641,355 L608,378 L583,391 L554,405 L525,405 L500,387 L483,374 L500,342 L508,306Z" data-state="Bauchi" data-zone="NE"/>
-          <path id="gombe" class="state-path" d="M650,225 L675,239 L704,252 L733,261 L750,284 L741,315 L721,342 L696,355 L666,355 L641,355 L666,329 L675,292 L666,256Z" data-state="Gombe" data-zone="NE"/>
-          <path id="borno" class="state-path" d="M671,95 L691,76 L733,45 L775,27 L816,36 L858,54 L891,76 L916,108 L933,149 L941,198 L925,243 L900,279 L866,306 L833,320 L800,324 L766,315 L741,315 L750,284 L733,261 L704,252 L675,239 L650,225 L650,189 L679,162 L691,121Z" data-state="Borno" data-zone="NE"/>
-          <path id="yobe" class="state-path" d="M641,76 L671,95 L691,121 L679,162 L650,189 L650,225 L625,207 L591,216 L608,72 L641,76Z" data-state="Yobe" data-zone="NE"/>
-          <path id="adamawa" class="state-path" d="M741,315 L766,315 L800,324 L833,320 L866,306 L900,279 L908,315 L916,360 L900,405 L875,441 L841,468 L808,486 L775,495 L741,486 L716,459 L696,428 L683,396 L691,369 L708,346 L721,342Z" data-state="Adamawa" data-zone="NE"/>
-          <path id="taraba" class="state-path" d="M554,405 L583,391 L608,378 L641,355 L666,355 L696,355 L708,346 L691,369 L683,396 L696,428 L716,459 L741,486 L716,522 L683,549 L650,567 L616,576 L587,567 L566,580 L550,554 L566,531 L587,509 L608,481 L625,450 L621,423Z" data-state="Taraba" data-zone="NE"/>
-          <!-- State labels -->
-          <text class="state-label current" x="64" y="664" data-for="lagos">Lagos</text>
-          <text class="state-label" x="61" y="634" data-for="ogun">Ogun</text>
-          <text class="state-label" x="100" y="558" data-for="oyo">Oyo</text>
-          <text class="state-label" x="189" y="560" data-for="osun">Osun</text>
-          <text class="state-label" x="237" y="551" data-for="ekiti">Ekiti</text>
-          <text class="state-label" x="189" y="635" data-for="ondo">Ondo</text>
-          <text class="state-label" x="303" y="628" data-for="edo">Edo</text>
-          <text class="state-label" x="277" y="726" data-for="delta">Delta</text>
-          <text class="state-label" x="294" y="827" data-for="bayelsa">Bayelsa</text>
-          <text class="state-label" x="363" y="793" data-for="rivers">Rivers</text>
-          <text class="state-label" x="442" y="803" data-for="akwa-ibom">Akwa Ibom</text>
-          <text class="state-label" x="491" y="704" data-for="cross-river">Cross River</text>
-          <text class="state-label" x="366" y="672" data-for="anambra">Anambra</text>
-          <text class="state-label" x="414" y="674" data-for="enugu">Enugu</text>
-          <text class="state-label" x="472" y="689" data-for="ebonyi">Ebonyi</text>
-          <text class="state-label" x="364" y="714" data-for="imo">Imo</text>
-          <text class="state-label" x="422" y="738" data-for="abia">Abia</text>
-          <text class="state-label" x="185" y="496" data-for="kwara">Kwara</text>
-          <text class="state-label" x="212" y="424" data-for="niger">Niger</text>
-          <text class="state-label" x="402" y="454" data-for="fct">FCT</text>
-          <text class="state-label" x="356" y="525" data-for="kogi">Kogi</text>
-          <text class="state-label" x="461" y="563" data-for="benue">Benue</text>
-          <text class="state-label" x="571" y="481" data-for="plateau">Plateau</text>
-          <text class="state-label" x="482" y="451" data-for="nassarawa">Nassarawa</text>
-          <text class="state-label" x="209" y="82" data-for="sokoto">Sokoto</text>
-          <text class="state-label" x="314" y="134" data-for="zamfara">Zamfara</text>
-          <text class="state-label" x="159" y="170" data-for="kebbi">Kebbi</text>
-          <text class="state-label" x="411" y="119" data-for="katsina">Katsina</text>
-          <text class="state-label" x="493" y="175" data-for="kano">Kano</text>
-          <text class="state-label" x="600" y="148" data-for="jigawa">Jigawa</text>
-          <text class="state-label" x="378" y="291" data-for="kaduna">Kaduna</text>
-          <text class="state-label" x="573" y="308" data-for="bauchi">Bauchi</text>
-          <text class="state-label" x="691" y="299" data-for="gombe">Gombe</text>
-          <text class="state-label" x="783" y="190" data-for="borno">Borno</text>
-          <text class="state-label" x="644" y="146" data-for="yobe">Yobe</text>
-          <text class="state-label" x="794" y="385" data-for="adamawa">Adamawa</text>
-          <text class="state-label" x="639" y="462" data-for="taraba">Taraba</text>
+      <div class="map-section">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Outline map of Nigeria with Lagos marked">
+          <title>Nigeria, with Lagos marked</title>
+          <!-- Simplified Nigeria outline -->
+          <path d="M40,30 L70,20 L100,18 L130,22 L155,35 L170,55 L178,80 L175,105 L168,125 L155,140 L140,152 L125,160 L110,168 L95,172 L80,170 L60,172 L48,165 L38,155 L30,142 L22,125 L18,105 L20,80 L25,60 L32,42Z" fill="#E6F5F2" stroke="#008476" stroke-width="1.5" fill-rule="evenodd"/>
+          <!-- Lagos marker -->
+          <circle cx="58" cy="162" r="6" fill="#008476" stroke="#006459" stroke-width="1.5"/>
+          <text x="58" y="180" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="11" fill="#008476" font-weight="600">Lagos</text>
         </svg>
-        <div class="map-tooltip" id="map-tooltip">
-          <div class="tip-state"></div>
-          <div class="tip-count"></div>
+        <div class="map-caption">
+          <h3>Registered nationwide, currently operating from Lagos</h3>
+          <p>The Heart Gate Empowerment Foundation is registered to work across Nigeria. Our current base of operations is in Lagos State.</p>
         </div>
-        <div class="map-state-panel" id="map-state-panel">
-          <button class="panel-close" aria-label="Close">&times;</button>
-          <h4 id="panel-state-name"></h4>
-          <div id="panel-content"></div>
-        </div>
-        <noscript>
-          <p style="color:var(--text-secondary);font-size:0.9rem;margin-top:var(--space-md);">This map is interactive with JavaScript enabled. We are registered to operate across all of Nigeria and currently based in Lagos.</p>
-        </noscript>
       </div>
     </div>
   </section>
 
-  <!-- Mid-page CTAs (requirement G) -->
-  <section class="section" style="background:var(--garnet-light);padding:var(--space-xl) 0;">
-    <div class="container" style="text-align:center;">
-      <h2 class="section-title" style="margin-bottom:var(--space-md);">How you can get involved</h2>
-      <p style="color:var(--text-secondary);max-width:480px;margin:0 auto var(--space-lg);">Whether you need support or want to give your time, there is a clear path for you.</p>
-      <div style="display:flex;gap:var(--space-md);justify-content:center;flex-wrap:wrap;">
-        <a href="get-involved.html" class="btn btn-filled">Apply for support</a>
-        <a href="get-involved.html#volunteer" class="btn">Volunteer with us</a>
+  <!-- 6. GET INVOLVED CTA -->
+  <section class="cta-section" id="get-involved">
+    <div class="container">
+      <h2 class="section-title">Get involved</h2>
+      <p>Whether you need support or want to give your time, there is a clear path for you.</p>
+      <div class="cta-buttons">
+        <a href="apply.html" class="btn btn-primary">Apply for Support</a>
+        <a href="volunteer.html" class="btn">Volunteer</a>
+        <a href="donate.html" class="btn btn-accent">Donate</a>
       </div>
     </div>
   </section>
+
 </main>
 
-<footer class="site-footer">
+<!-- 7. FOOTER -->
+<footer class="site-footer" id="contact">
   <div class="container">
     <div class="footer-grid">
       <div class="footer-col">
-        <h4>Heart Gate Foundation</h4>
-        <p>A registered charity in Nigeria.<br>RC 9772451</p>
-        <div class="footer-ctas">
-          <a href="get-involved.html" class="btn btn-sm">Apply for support</a>
-          <a href="get-involved.html#volunteer" class="btn btn-sm">Volunteer</a>
-        </div>
+        <h4>Contact</h4>
+        <p>Chairman: <a href="tel:+2348108586473">+234 810 858 6473</a></p>
+        <p>Secretary: <a href="tel:+2348064488078">+234 806 448 8078</a></p>
+        <p><a href="mailto:info@heartgatefoundation.org.ng">info@heartgatefoundation.org.ng</a></p>
+        <p>26, Akintunde Street, Mafoluku, Oshodi-Isolo, Lagos State, Nigeria</p>
       </div>
       <div class="footer-col">
-        <h4>Pages</h4>
+        <h4>Quick links</h4>
         <ul>
           <li><a href="about.html">About us</a></li>
-          <li><a href="programmes.html">Programmes</a></li>
-          <li><a href="impact.html">Our work</a></li>
-          <li><a href="news.html">News</a></li>
-          <li><a href="get-involved.html">Get involved</a></li>
+          <li><a href="our-work.html">Our work</a></li>
+          <li><a href="apply.html">Apply for Support</a></li>
+          <li><a href="volunteer.html">Volunteer</a></li>
+          <li><a href="donate.html">Donate</a></li>
         </ul>
       </div>
       <div class="footer-col">
         <h4>Accountability</h4>
         <ul>
-          <li><a href="about.html#transparency">Governance &amp; transparency</a></li>
-          <li><a href="impact.html">Impact ledger</a></li>
+          <li><a href="about.html#governance">Governance</a></li>
+          <li><a href="our-work.html">Impact ledger</a></li>
         </ul>
+        <p class="footer-accountability">Every completed activity will be published with date, location and cost.</p>
       </div>
     </div>
     <div class="footer-bottom">
-      <p>&copy; 2026 Heart Gate Foundation. All rights reserved.</p>
+      <p>&copy; 2026 The Heart Gate Empowerment Foundation. All rights reserved.</p>
     </div>
   </div>
 </footer>
 
 <script>
-(function(){
-  function esc(s){var d=document.createElement('div');d.textContent=s;return d.innerHTML;}
-
-  // Quote rotation
-  var quotes=[
-    {text:'"If you want to go fast, go alone. If you want to go far, go together."',attr:'African proverb'},
-    {text:'"However long the night, the dawn will break."',attr:'African proverb'},
-    {text:'"The best time to plant a tree was twenty years ago. The second best time is now."',attr:'African proverb'},
-    {text:'"We make a living by what we get, but we make a life by what we give."',attr:'Winston Churchill'},
-    {text:'"No one has ever become poor by giving."',attr:'Anne Frank'}
-  ];
-  var qi=Math.floor(Math.random()*quotes.length);
-  var qt=document.getElementById('quote-text');
-  var qa=document.getElementById('quote-attr');
-  if(qt&&qa){qt.textContent=quotes[qi].text;qa.textContent=quotes[qi].attr;}
-
-  // Load config and render programme cards
-  fetch('content/config.json').then(function(r){return r.json()}).then(function(cfg){
-    if(!cfg.PROGRAMMES||!cfg.PROGRAMMES.length)return;
-    var grid=document.getElementById('programmes-grid');
-    if(!grid)return;
-    var html='';
-    cfg.PROGRAMMES.forEach(function(p){
-      if(p.name.indexOf('[TODO')===0)return;
-      html+='<div class="card"><h3>'+esc(p.name)+'</h3><p>'+esc(p.summary)+'</p><p style="margin-top:0.5rem"><a href="programmes.html#'+esc(p.id)+'">Learn more and apply</a></p></div>';
+(function () {
+  // Accessible hamburger toggle
+  var toggle = document.querySelector('.nav-toggle');
+  if (toggle) {
+    toggle.addEventListener('click', function () {
+      var expanded = this.getAttribute('aria-expanded') === 'true';
+      this.setAttribute('aria-expanded', String(!expanded));
+      this.setAttribute('aria-label', expanded ? 'Open menu' : 'Close menu');
     });
-    if(html)grid.innerHTML=html;
-  }).catch(function(){});
-
-  // Load impact data for summary + map
-  var impactByState={};
-  fetch('content/impact.json').then(function(r){return r.json()}).then(function(entries){
-    if(!entries)return;
-
-    // Build state lookup
-    entries.forEach(function(e){
-      var st=e.state||'';
-      if(!st)return;
-      if(!impactByState[st])impactByState[st]=[];
-      impactByState[st].push(e);
-    });
-
-    // Highlight active states on map
-    var paths=document.querySelectorAll('.state-path');
-    for(var i=0;i<paths.length;i++){
-      var stateName=paths[i].getAttribute('data-state');
-      if(impactByState[stateName]&&impactByState[stateName].length>0){
-        if(!paths[i].classList.contains('current')){
-          paths[i].classList.add('active');
-        }
-        // Also highlight the label
-        var lbl=document.querySelector('.state-label[data-for="'+paths[i].id+'"]');
-        if(lbl)lbl.style.fontWeight='600';
-      }
-    }
-
-    // Render impact summary on homepage
-    if(!entries.length)return;
-    var el=document.getElementById('impact-summary');
-    if(!el)return;
-    var latest=entries.slice(0,3);
-    var html='';
-    latest.forEach(function(e){
-      html+='<div class="news-entry"><div class="news-meta"><time>'+esc(e.date)+'</time>';
-      if(e.location)html+='<span class="news-tag">'+esc(e.location)+'</span>';
-      if(e.programme)html+='<span class="news-tag">'+esc(e.programme)+'</span>';
-      html+='</div><h3>'+esc(e.description)+'</h3></div>';
-    });
-    html+='<p class="mt-lg"><a href="impact.html" class="btn btn-sm">View full ledger</a></p>';
-    el.innerHTML=html;
-  }).catch(function(){});
-
-  // Interactive map: tooltip
-  var tooltip=document.getElementById('map-tooltip');
-  var mapWrap=document.getElementById('nigeria-map-wrap');
-  if(tooltip&&mapWrap){
-    var paths=document.querySelectorAll('.state-path');
-    for(var i=0;i<paths.length;i++){
-      paths[i].addEventListener('mouseenter',function(ev){
-        var name=this.getAttribute('data-state');
-        var entries=impactByState[name]||[];
-        tooltip.querySelector('.tip-state').textContent=name;
-        if(this.classList.contains('current')){
-          tooltip.querySelector('.tip-count').textContent='Our current base of operations';
-        }else if(entries.length>0){
-          tooltip.querySelector('.tip-count').textContent=entries.length+' activit'+(entries.length===1?'y':'ies')+' recorded';
-        }else{
-          tooltip.querySelector('.tip-count').textContent='No activities yet';
-        }
-        tooltip.style.display='block';
-      });
-      paths[i].addEventListener('mousemove',function(ev){
-        var rect=mapWrap.getBoundingClientRect();
-        tooltip.style.left=(ev.clientX-rect.left+12)+'px';
-        tooltip.style.top=(ev.clientY-rect.top-10)+'px';
-      });
-      paths[i].addEventListener('mouseleave',function(){
-        tooltip.style.display='none';
-      });
-
-      // Click handler
-      paths[i].addEventListener('click',function(){
-        var name=this.getAttribute('data-state');
-        showStatePanel(name);
-      });
-    }
   }
-
-  // State panel
-  var panel=document.getElementById('map-state-panel');
-  var panelName=document.getElementById('panel-state-name');
-  var panelContent=document.getElementById('panel-content');
-  var panelClose=panel?panel.querySelector('.panel-close'):null;
-  if(panelClose){
-    panelClose.addEventListener('click',function(){panel.classList.remove('visible');});
-  }
-
-  function showStatePanel(stateName){
-    if(!panel||!panelName||!panelContent)return;
-    panelName.textContent=stateName+' State';
-    var entries=impactByState[stateName]||[];
-    if(stateName==='Lagos'&&entries.length===0){
-      panelContent.innerHTML='<p>Lagos is our current base of operations. Our first programmes are being set up here. Activities will appear as they are completed.</p>';
-    }else if(stateName==='FCT'&&entries.length===0){
-      panelContent.innerHTML='<p>The Heart Gate Empowerment Foundation was incorporated in Abuja, the Federal Capital Territory, on 13 August 2026.</p>';
-    }else if(entries.length===0){
-      panelContent.innerHTML='<p class="panel-empty">No activities recorded in '+esc(stateName)+' yet. When we begin work here, every activity will be listed with its date, location and cost.</p>';
-    }else{
-      var html='<p style="margin-bottom:0.75rem;font-size:0.85rem;color:var(--text-secondary);">'+entries.length+' activit'+(entries.length===1?'y':'ies')+' recorded:</p>';
-      entries.forEach(function(e){
-        html+='<div class="panel-entry"><div class="panel-date">'+esc(e.date)+' &middot; '+esc(e.programme||'General')+'</div><p>'+esc(e.description)+'</p></div>';
-      });
-      html+='<p style="margin-top:0.75rem"><a href="impact.html" class="btn btn-sm">View full ledger</a></p>';
-      panelContent.innerHTML=html;
-    }
-    panel.classList.add('visible');
-    panel.scrollIntoView({behavior:'smooth',block:'nearest'});
-  }
-
-  // Donate visibility
-  fetch('content/config.json').then(function(r){return r.json()}).then(function(cfg){
-    if(!cfg.DONATE_ENABLED){
-      var donateLinks=document.querySelectorAll('[data-donate-link]');
-      for(var i=0;i<donateLinks.length;i++)donateLinks[i].style.display='none';
-    }
-  }).catch(function(){});
 })();
 </script>
 </body>

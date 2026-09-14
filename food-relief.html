@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Food Relief - Heart Gate Foundation</title>
+<meta name="description" content="Food Relief programme: food assistance and relief materials for people who cannot meet their basic needs in Lagos. Find out if you are eligible and how to register.">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}img,svg{display:block;max-width:100%}
+:root{--teal:#008476;--teal-dark:#006459;--teal-light:#E6F5F2;--magenta:#BE4A93;--magenta-dark:#9A3B77;--ink:#1A1A2E;--stone:#57534E;--white:#FFFFFF;--border:#E0DDD8;--font-sans:'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Noto Sans',sans-serif;--font-serif:'IBM Plex Serif',Georgia,'Times New Roman',serif;--max-w:920px;--sp-1:0.25rem;--sp-2:0.5rem;--sp-3:0.75rem;--sp-4:1rem;--sp-6:1.5rem;--sp-8:2rem;--sp-12:3rem;--sp-16:4rem}
+body{font-family:var(--font-sans);font-size:1rem;line-height:1.6;color:var(--ink);background:var(--white);-webkit-font-smoothing:antialiased}
+a{color:var(--teal);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:2px;transition:color 0.15s}a:hover{color:var(--teal-dark)}
+h1,h2,h3,h4{line-height:1.25;font-weight:700;color:var(--ink)}
+h1{font-family:var(--font-serif);font-size:1.75rem}
+h2{font-family:var(--font-serif);font-size:1.35rem;margin-bottom:var(--sp-4)}
+h3{font-family:var(--font-sans);font-size:1.1rem;margin-bottom:var(--sp-2)}
+h4{font-family:var(--font-sans);font-size:1rem;margin-bottom:var(--sp-2)}
+p+p{margin-top:var(--sp-4)}
+.container{max-width:var(--max-w);margin:0 auto;padding:0 var(--sp-4)}
+.site-header{background:var(--white);border-bottom:1px solid var(--border);position:sticky;top:0;z-index:100}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;padding:var(--sp-3) var(--sp-4);max-width:var(--max-w);margin:0 auto}
+.nav-brand{font-family:var(--font-serif);font-weight:700;font-size:1.1rem;color:var(--teal);text-decoration:none;letter-spacing:-0.01em;white-space:nowrap;display:flex;align-items:center;gap:var(--sp-2)}.nav-brand:hover{color:var(--teal-dark)}
+.nav-toggle{display:none;background:none;border:none;padding:var(--sp-2);color:var(--ink);line-height:1;min-width:44px;min-height:44px;align-items:center;justify-content:center;cursor:pointer}
+.nav-menu{display:flex;align-items:center;gap:var(--sp-4)}
+.nav-links{display:flex;align-items:center;gap:var(--sp-4);list-style:none}
+.nav-links a{font-size:0.875rem;font-weight:400;color:var(--stone);text-decoration:none;white-space:nowrap;padding:var(--sp-1) 0;transition:color 0.15s}.nav-links a:hover{color:var(--teal)}.nav-links a[aria-current="page"]{color:var(--teal);font-weight:600}
+.nav-cta{display:inline-flex;align-items:center;justify-content:center;font-family:var(--font-sans);font-size:0.8rem;font-weight:600;text-decoration:none;padding:0.4rem 0.9rem;min-height:36px;border:2px solid var(--teal);color:var(--white);background:var(--teal);cursor:pointer;transition:background 0.15s,color 0.15s,border-color 0.15s;line-height:1.2}
+.nav-cta:hover{background:var(--teal-dark);border-color:var(--teal-dark);color:var(--white)}
+.btn{display:inline-flex;align-items:center;justify-content:center;font-family:var(--font-sans);font-size:0.875rem;font-weight:600;text-decoration:none;padding:0.625rem 1.25rem;min-height:44px;border:2px solid var(--teal);color:var(--teal);background:transparent;cursor:pointer;transition:background 0.15s,color 0.15s,border-color 0.15s;line-height:1.2}
+.btn:hover{background:var(--teal);color:var(--white)}
+.btn-filled{background:var(--teal);color:var(--white)}.btn-filled:hover{background:var(--teal-dark);border-color:var(--teal-dark);color:var(--white)}
+.btn-sm{font-size:0.8rem;padding:0.4rem 0.9rem;min-height:36px}
+.page-header{background:var(--white);border-bottom:1px solid var(--border);padding:var(--sp-8) 0}
+.page-header h1{font-family:var(--font-serif)}
+.page-header p{color:var(--stone);margin-top:var(--sp-2);max-width:560px}
+.breadcrumb{font-size:0.85rem;color:var(--stone);margin-bottom:var(--sp-4)}
+.breadcrumb a{color:var(--teal);text-decoration:none}.breadcrumb a:hover{text-decoration:underline}
+.breadcrumb span{margin:0 var(--sp-1)}
+@media(max-width:699px){
+.nav-toggle{display:flex}
+.nav-menu{position:fixed;top:0;right:-280px;width:280px;height:100vh;background:var(--white);flex-direction:column;align-items:stretch;padding:var(--sp-8) var(--sp-4);box-shadow:-2px 0 8px rgba(0,0,0,0.1);transition:right 0.3s ease;z-index:200;overflow-y:auto}
+.nav-menu.is-open{right:0}
+.nav-links{flex-direction:column;align-items:stretch;gap:0}
+.nav-links a{padding:var(--sp-2) 0;min-height:44px;display:flex;align-items:center}
+.nav-cta{margin-top:var(--sp-4);text-align:center;justify-content:center}
+}
+@media(min-width:700px){h1{font-size:2.25rem}}
+</style>
+<link rel="stylesheet" href="css/style.css" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="css/style.css"></noscript>
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="nav-wrap container" aria-label="Main navigation">
+    <a href="index.html" class="nav-brand">
+      <img src="documents/tentative_logo.png" alt="" height="40" width="40">
+      Heart Gate Foundation
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Menu">
+      <span class="nav-toggle-icon"></span>
+    </button>
+    <div class="nav-menu" id="nav-menu">
+      <ul class="nav-links">
+        <li><a href="apply.html" aria-current="page">Apply for Support</a></li>
+        <li><a href="volunteer.html">Get involved</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="our-work.html">Our work</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <a href="apply.html" class="btn btn-primary btn-sm nav-cta">Apply for Support</a>
+    </div>
+  </nav>
+</header>
+
+<main>
+  <section class="page-header">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="index.html">Home</a>
+        <span>&rsaquo;</span>
+        <a href="apply.html">Apply for Support</a>
+        <span>&rsaquo;</span>
+        Food Relief
+      </nav>
+      <h1>Food Relief</h1>
+    </div>
+  </section>
+
+  <section class="section" style="padding:var(--sp-8) 0;">
+    <div class="container">
+
+      <p style="font-style:italic;color:var(--stone);margin-bottom:var(--sp-6);max-width:640px;">"To distribute food assistance and relief materials to underprivileged persons."</p>
+
+      <h2>About this programme</h2>
+      <p>This programme distributes food and relief materials to people who cannot meet their basic needs. It covers both ongoing food insecurity and acute situations where communities need immediate support after a crisis. We aim to reach people directly, with clear records of what was distributed, where, and to whom.</p>
+
+      <h2 style="margin-top:var(--sp-8);">Who this is for</h2>
+      <p>Individuals and families in Lagos who do not have enough food to meet their basic needs.</p>
+
+      <h2 style="margin-top:var(--sp-8);">What you need to provide</h2>
+      <ul style="list-style:disc;padding-left:var(--sp-6);color:var(--stone);font-size:0.95rem;margin-bottom:var(--sp-4);">
+        <li>A completed interest registration form</li>
+        <li>Proof of identity (national ID, voter's card, or similar)</li>
+      </ul>
+
+      <h2 style="margin-top:var(--sp-8);">What happens after you register</h2>
+      <ol style="list-style:decimal;padding-left:var(--sp-6);color:var(--stone);font-size:0.95rem;margin-bottom:var(--sp-4);">
+        <li style="margin-bottom:var(--sp-2);">You fill in a registration form with your contact details and basic information.</li>
+        <li style="margin-bottom:var(--sp-2);">We verify your situation and check that you meet the eligibility criteria.</li>
+        <li style="margin-bottom:var(--sp-2);">If you are eligible, we arrange food assistance for you.</li>
+        <li>We contact you to explain the next steps and arrange collection or delivery.</li>
+      </ol>
+
+      <h2 style="margin-top:var(--sp-8);">Programme status</h2>
+      <p>This programme is being set up. You can register your interest now and we will contact you when applications open.</p>
+
+      <div style="margin-top:var(--sp-8);">
+        <a href="contact.html" class="btn btn-filled">Register your interest</a>
+        <p style="margin-top:var(--sp-2);font-size:0.9rem;color:var(--stone);">You can also call us: <a href="tel:+2348108586473">+234 810 858 6473</a> or <a href="tel:+2348064488078">+234 806 448 8078</a></p>
+      </div>
+
+      <div style="background:var(--teal-light);padding:var(--sp-6);margin-top:var(--sp-8);">
+        <p style="color:var(--stone);font-size:0.95rem;">Documents are not required to start. We collect your details first, then explain what documents are needed and when.</p>
+      </div>
+
+      <p style="margin-top:var(--sp-6);font-size:0.9rem;color:var(--stone);">Your information is stored securely. <a href="privacy.html">Read our privacy notice.</a></p>
+
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <p>The Heart Gate Empowerment Foundation</p>
+        <p>RC 9772451</p>
+        <p style="margin-top:var(--sp-2);"><a href="mailto:info@heartgatefoundation.org.ng">info@heartgatefoundation.org.ng</a></p>
+        <p><a href="tel:+2348108586473">+234 810 858 6473</a></p>
+        <p><a href="tel:+2348064488078">+234 806 448 8078</a></p>
+      </div>
+      <div class="footer-col">
+        <h4>Links</h4>
+        <ul>
+          <li><a href="apply.html">Apply for Support</a></li>
+          <li><a href="volunteer.html">Get involved</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="our-work.html">Our work</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Accountability</h4>
+        <ul>
+          <li><a href="about.html#governance">Governance and transparency</a></li>
+          <li><a href="our-work.html">Impact ledger</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 The Heart Gate Empowerment Foundation.</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var btn=document.querySelector('.nav-toggle');
+  var menu=document.getElementById('nav-menu');
+  if(btn&&menu){
+    btn.addEventListener('click',function(){
+      var open=btn.getAttribute('aria-expanded')==='true';
+      btn.setAttribute('aria-expanded',String(!open));
+      menu.classList.toggle('is-open');
+    });
+  }
+})();
+</script>
+</body>
+</html>

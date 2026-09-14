@@ -1,0 +1,66 @@
+[
+  {
+    "id": "health-access",
+    "name": "Health Access",
+    "summary": "We help vulnerable individuals and low-income households gain access to health insurance they could not otherwise afford.",
+    "object": "To facilitate access to free and quality health insurance schemes for vulnerable individuals and low-income households.",
+    "description": "Many families in Nigeria go without basic health coverage because the cost is out of reach. This programme connects vulnerable individuals and low-income households with health insurance schemes they could not otherwise access. We identify eligible people, help them understand what is available, and support them through the enrolment process so they gain real, usable coverage.",
+    "who": "Individuals and families in Lagos who cannot afford health insurance. You do not need to be employed.",
+    "what_to_provide": [
+      "A completed interest registration form",
+      "Proof of identity (national ID, voter's card, or similar)",
+      "Proof of address"
+    ],
+    "what_happens": "We review your registration. If you are eligible, we connect you with a health insurance provider at no cost to you. We will contact you to explain the next steps.",
+    "status": "This programme is being set up. You can register your interest now and we will contact you when applications open.",
+    "form_url": ""
+  },
+  {
+    "id": "livelihood-support",
+    "name": "Livelihood Support",
+    "summary": "We provide business support to people in difficult circumstances who are working to rebuild sustainable livelihoods.",
+    "object": "To provide business support to distressed individuals seeking to rebuild sustainable livelihoods.",
+    "description": "This programme is for people who have the ability and determination to support themselves but lack the resources to get started or to recover after a serious setback. We provide practical business support, whether that means materials, equipment, working capital or guidance, to help them build or rebuild a sustainable livelihood.",
+    "who": "People who have lost their livelihood or business and need support to start again. You must be based in Lagos.",
+    "what_to_provide": [
+      "A completed interest registration form",
+      "Proof of identity (national ID, voter's card, or similar)",
+      "A brief description of your business idea or previous livelihood"
+    ],
+    "what_happens": "We assess your situation and, if you are eligible, provide business support. This may include materials, training, or seed funding.",
+    "status": "This programme is being set up. You can register your interest now and we will contact you when applications open.",
+    "form_url": ""
+  },
+  {
+    "id": "food-relief",
+    "name": "Food Relief",
+    "summary": "We distribute food and relief materials to people who do not have enough to meet their basic needs.",
+    "object": "To distribute food assistance and relief materials to underprivileged persons.",
+    "description": "This programme distributes food and relief materials to people who cannot meet their basic needs. It covers both ongoing food insecurity and acute situations where communities need immediate support after a crisis. We aim to reach people directly, with clear records of what was distributed, where, and to whom.",
+    "who": "Individuals and families in Lagos who do not have enough food to meet their basic needs.",
+    "what_to_provide": [
+      "A completed interest registration form",
+      "Proof of identity (national ID, voter's card, or similar)"
+    ],
+    "what_happens": "We verify your situation and arrange food assistance. We will contact you to explain the next steps.",
+    "status": "This programme is being set up. You can register your interest now and we will contact you when applications open.",
+    "form_url": ""
+  },
+  {
+    "id": "education-grants",
+    "name": "Education Grants",
+    "summary": "We facilitate scholarships, bursaries and educational grants for students who cannot afford the cost of their education.",
+    "object": "To promote access to quality education by facilitating scholarships, bursaries, and educational grants for financially disadvantaged students.",
+    "description": "This programme facilitates scholarships, bursaries and educational grants for students who cannot afford their school or university fees. Access to education should not depend on a family's financial position. We work to identify students with the ability and commitment to succeed in their studies, then connect them with funding that allows them to stay in school.",
+    "who": "Students in Nigeria who cannot afford school fees, examination fees, or learning materials.",
+    "what_to_provide": [
+      "A completed interest registration form",
+      "Proof of identity (national ID, voter's card, or similar)",
+      "Proof of enrolment or admission to your school or institution",
+      "Evidence of financial need"
+    ],
+    "what_happens": "We review your registration. If you are eligible, we arrange payment of fees or provision of materials directly to your institution.",
+    "status": "This programme is being set up. You can register your interest now and we will contact you when applications open.",
+    "form_url": ""
+  }
+]
