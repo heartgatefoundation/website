@@ -1,6 +1,6 @@
 // Service Worker for Heart Gate Foundation
 // Caches programme pages and contact details for offline access
-var CACHE_NAME = 'hgf-v1';
+var CACHE_NAME = 'hgf-v2';
 var OFFLINE_URLS = [
   'apply.html',
   'health-access.html',
